@@ -1,0 +1,10 @@
+{
+  "description": "minio-operator jsonnet library",
+  "groups": "min.io",
+  "discover": {
+    "type": "github",
+    "repo": "https://github.com/minio/operator",
+    "crdPath": "resources/base/crds",
+    "versionLimit": 4
+  }
+}
